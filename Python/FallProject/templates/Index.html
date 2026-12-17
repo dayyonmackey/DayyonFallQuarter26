@@ -2,16 +2,25 @@
 
 {% block header %}
     <!-- Header Code goes here! -->
-     <h4>DoorDash - CSR Report Card</h4>
+     <h1>DoorDash - CSR Report Card</h1>
 {% endblock %}
 
-{% block navbar %}
-    <!-- Navbar Code goes here! -->
-{% endblock %}
 
 {% block body %}
     <!-- Body Code goes here! -->
-     <p>This will be an extensive research on DoorDash</p>
+     {% for pillar in pillars %}
+
+    <div class="csr-card">
+     
+        <h2>{{ pillar["Name"] }}</h2>
+
+        <h3>Grade: {{ pillar["Grade"] }}</h3>
+     
+        <p>{{ pillar["Research"] }}</p>
+
+    </div>
+
+   {% endfor %}
 {% endblock %}
 
 {% block footer %}

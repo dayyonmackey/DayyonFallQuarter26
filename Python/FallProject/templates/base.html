@@ -28,17 +28,21 @@ href="{{ url_for('static', filename='bootstrap-6.0.0-alpha.1-dist/css/bootstrap.
       <div class="drawer-body">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5000/">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">Features</a>
+            <a class="nav-link" href="http://127.0.0.1:5000/philantrophic">Philantrophic</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">Pricing</a>
+            <a class="nav-link" href="http://127.0.0.1:5000/ethical">Ethical</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            <a class="nav-link" href="http://127.0.0.1:5000/economic">Economic</a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://127.0.0.1:5000/legal">Legal</a>
+          </li>
+          
         </ul>
       </div>
     </dialog>
@@ -49,11 +53,9 @@ href="{{ url_for('static', filename='bootstrap-6.0.0-alpha.1-dist/css/bootstrap.
             
             {% endblock %}
 
-        <div class = "container mt-4">
-            {% block content %}
+            {% block body %}
             
             {% endblock %}
-        </div>
 
             {% block footer %} 
             

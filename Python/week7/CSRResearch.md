@@ -8,13 +8,13 @@ Company - DoorDash
 - Published metrics on impact and budgets are limited.
 
 DoorDash Programs/Actions
-- Project DASH: partnershup with food banks to deliver surplus food (e.g. Feeding America MealConnect).
+- Project DASH: partnership with food banks to deliver surplus food (e.g. Feeding America MealConnect).
 - COVID-19 relief: $200M "Main Street Strong" pledge to support restaurants and drivers (COVID relief grants).
 - Partnerships: with National Urban League (workforce training, digital literacy); Meals on Wheels (senior meal deliveries).
 - Donation campaigns: DoorDash Fund (formerly Project DASH) enabling charity donations at checkout. Grants to food charities.
 
 Evidence (metrics/outcomes)
-- Project DASH has delivered large olume (rescuing 1 million lbs of food by ~mid-2020; over 15 million meals by 2021 per company claims).
+- Project DASH has delivered large volume (rescuing 1 million lbs of food by ~mid-2020; over 15 million meals by 2021 per company claims).
 - Main Street Strong pledged $200M; specifics include loans/grants and zero commissions in certain cases.
 - NYC press (2026) says >$104M in tips recovery and $725M in wage increases for delivery workers (from Mamdani admin) - though this is enforcement, not company grant.
 
@@ -25,13 +25,13 @@ Strengths
 
 Gaps/Issues
 - Lack of detailed reporting on philanthropy (impact metrics and budgets not publicly tailled beyond news stories).
-- Major fianacial pledges (like the $200M) appear directed to business support (restaurants/drivers in economic ense) rather than pure charity.
+- Major fianacial pledges (like the $200M) appear directed to business support (restaurants/drivers in economic sense) rather than pure charity.
 - Some criticize mixed motives (PR vs. community good).
 
 
->Ethnical<
-- DoorDash has improved tip/payment transparency after earlier criticisms
-- Labor practices (independent contractor status, pay fairness), algorithmic transparency, data privacy, and supply-chain ethics remain areas for attention in DoorDash
+>Ethical<
+- DoorDash has improved tip/payment transparency after earlier criticisms.
+- Labor practices (independent contractor status, pay fairness), algorithmic transparency, data privacy, and supply-chain ethics remain areas for attention in DoorDash.
 
 DoorDash Programs/Actions
 - Labor independent contractor model; no minimum wage, benefits limited support services. COVID-19 initiatives (insurance reimbursement, equipment grants).
@@ -46,7 +46,7 @@ Evidence (metrics/outcomes)
 - Employee classification: company views workers as contractors; no benefits or guaranteed hours. SEC 10-K and news note this model.
 - Tip system: Critics found DoorDash was "taking" tips (base-pay scheme) until policy change.
 - Data use: CA AG found DoorDash sold user data without notice.
-- Algorithmic bais: Workers report lack of transpareny; new NYC initiative suggests failure to self-regulate.
+- Algorithmic bias: Workers report lack of transpareny; new NYC initiative suggests failure to self-regulate.
 - COVID-era support: small (limited emergency funds).
 
 Strengths
@@ -112,26 +112,3 @@ Gaps/Issues
 - Still faces many unresolved legal issue (NYC enforcement indicates widespread wage theft).
 - Risk of new laws (AB5-like) or reclassification (Prop 22 litigation still unsettled).
 - Past missteps (non-compliance with sick pay, tip promises) dent credibility.
-
-
-Focused CSR Research
-
-Philantrophic
-- 
-- 
-- 
-
-Ethnical
-- 
-- 
-- 
-
-Economic
-- 
-- 
-- 
-
-Legal
-- 
-- 
-- 
